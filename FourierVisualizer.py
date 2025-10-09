@@ -1,9 +1,9 @@
-#=================================
+# ==================================================================
 # Ported from MATLAB code to matplotlib
-# Original MATLAB code is not min and can be
-# fount at the link below:
+# Original MATLAB code is not mine and can be
+# found at the link below:
 # https://www.mathworks.com/matlabcentral/fileexchange/49533-fourier-series-animation-using-harmonic-circles
-#=================================
+# ==================================================================
 
 #region IMPORTS
 import matplotlib.pyplot as plt
